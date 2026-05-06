@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".activity_signup">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/top_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:fontFamily="@font/akira_expanded"
+                android:text="@string/app_name"
+                android:textAlignment="center"
+                android:textColor="#FFA500"
+                android:textSize="27sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/abel"
+                android:text="Your ultimate travel companion"
+                android:textColor="#2E2D2D"
+                android:textSize="20dp" />
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:layout_width="270dp"
+                android:layout_height="120dp"
+                android:layout_marginTop="20dp"
+                app:lottie_autoPlay="true"
+                app:lottie_loop="true"
+                app:lottie_rawRes="@raw/t1" />
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView"
+                android:layout_width="350dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#fffffc"
+                android:layout_marginTop="1dp"
+                android:layout_marginBottom="3dp"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="10dp">
+                <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fillViewport="true">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center_horizontal"
+                        android:orientation="vertical"
+                        android:padding="24dp">
+
+                        <TextView
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/acme"
+                            android:text="Create an account."
+                            android:textColor="#DC474444"
+                            android:textSize="23sp" />
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/textInput"
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            android:layout_width="300dp"
+                            android:layout_height="96dp"
+                            android:layout_gravity="center"
+                            android:hint="Username"
+                            android:textColorHint="@color/black"
+                            app:boxCornerRadiusBottomEnd="10dp"
+                            app:boxCornerRadiusBottomStart="10dp"
+                            app:boxCornerRadiusTopEnd="10dp"
+                            app:boxCornerRadiusTopStart="10dp"
+                            app:boxStrokeColor="#FBCA89"
+                            app:counterEnabled="true"
+                            app:counterMaxLength="5"
+                            app:counterTextColor="@color/black"
+                            app:endIconMode="clear_text"
+                            app:endIconTint="@color/black"
+                            app:hintTextColor="@color/black"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.533"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintVertical_bias="0.477"
+                            app:prefixTextColor="#FF9100"
+                            app:startIconDrawable="@drawable/baseline_person_24"
+                            app:startIconTint="#000307">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/et_nm"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="textPersonName"
+                                android:textColor="#DC474444" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            android:layout_width="300dp"
+                            android:layout_height="90dp"
+                            android:layout_gravity="center"
+                            android:hint="E-mail"
+                            android:textColorHint="@color/black"
+                            app:boxCornerRadiusBottomEnd="10dp"
+                            app:boxCornerRadiusBottomStart="10dp"
+                            app:boxCornerRadiusTopEnd="10dp"
+                            app:boxCornerRadiusTopStart="10dp"
+                            app:boxStrokeColor="#FBCA89"
+                            app:counterEnabled="true"
+                            app:counterMaxLength="10"
+                            app:counterTextColor="@color/black"
+                            app:endIconMode="clear_text"
+                            app:endIconTint="@color/black"
+                            app:hintTextColor="@color/black"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.533"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintVertical_bias="0.477"
+                            app:prefixTextColor="@color/black"
+                            app:startIconDrawable="@drawable/baseline_email_24"
+                            app:startIconTint="#121212">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/et_em"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="textEmailAddress"
+                                android:textColor="#DC474444"/>
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            android:layout_width="300dp"
+                            android:layout_height="90dp"
+                            android:layout_gravity="center"
+                            android:hint="Password"
+                            android:textColorHint="@color/black"
+                            app:boxCornerRadiusBottomEnd="10dp"
+                            app:boxCornerRadiusBottomStart="10dp"
+                            app:boxCornerRadiusTopEnd="10dp"
+                            app:boxCornerRadiusTopStart="10dp"
+                            app:boxStrokeColor="#FBCA89"
+                            app:counterEnabled="true"
+                            app:counterMaxLength="8"
+                            app:counterTextColor="@color/black"
+                            app:endIconTint="@color/black"
+                            app:hintTextColor="@color/black"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.533"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintVertical_bias="0.477"
+                            app:passwordToggleEnabled="true"
+                            app:passwordToggleTint="#1b396c"
+                            app:prefixTextColor="@color/black"
+                            app:startIconDrawable="@drawable/baseline_password_24"
+                            app:startIconTint="#080909">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/et_pass"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="textPassword"
+                                android:textColor="#DC474444"/>
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <Button
+                            android:id="@+id/btn_su"
+                            android:layout_width="185dp"
+                            android:layout_height="50dp"
+                            android:layout_gravity="center"
+                            android:backgroundTint="#FFA500"
+                            android:text="Setup Profile"
+                            android:textColor="#F6F5F5" />
+
+                    </LinearLayout>
+                </ScrollView>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/tv_signin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="normal"
+                android:layout_marginTop="30dp"
+                android:text="_"
+                android:textColor="#2E2D2D"
+                android:textSize="16dp"
+
+                />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

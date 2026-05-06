@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    card_view:cardElevation="6dp"
+    card_view:cardCornerRadius="8dp"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/edittext_border">
+        <TextView
+            android:layout_marginLeft="10dp"
+            android:id="@+id/tvPackage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Package Name"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#000000" />
+
+        <TextView
+            android:layout_marginLeft="10dp"
+            android:id="@+id/tvPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Price"
+            android:textColor="#555555" />
+
+        <TextView
+            android:layout_marginLeft="10dp"
+            android:id="@+id/tvTravellers"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Travellers"
+            android:textColor="#555555" />
+
+        <TextView
+            android:layout_marginLeft="10dp"
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DOB"
+            android:textColor="#555555" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

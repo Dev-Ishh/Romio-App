@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home"
+        android:checked="true"
+        />
+
+    <item
+        android:id="@+id/nav_holiday_package"
+        android:icon="@drawable/ic_location"
+        android:title="Holidays"/>
+
+    <item
+        android:id="@+id/nav_hotels"
+        android:icon="@drawable/ic_hotel"
+        android:title="Hotel"/>
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/baseline_person_24"
+        android:title="Profile"/>
+</menu>

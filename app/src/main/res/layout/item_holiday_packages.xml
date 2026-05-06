@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="6dp"
+    android:background="@color/white">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:background="@color/white">
+
+        <!-- Package Title -->
+        <TextView
+            android:id="@+id/tvPackageTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/bellefair"
+            android:text="Package Title"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Small Image -->
+        <ImageView
+            android:id="@+id/imgPackage"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_below="@id/tvPackageTitle"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="10dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/rounded_img"
+            android:clipToOutline="true"
+            android:src="@drawable/intro4" />
+
+
+        <!-- Location -->
+        <TextView
+            android:id="@+id/tvLocation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/imgPackage"
+            android:layout_alignTop="@id/imgPackage"
+            android:layout_marginStart="12dp"
+            android:text="Location: Goa"
+            android:textColor="@color/black"/>
+
+        <!-- Duration -->
+        <TextView
+            android:id="@+id/tvDuration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvLocation"
+            android:layout_alignStart="@id/tvLocation"
+            android:text="Duration: 3 Days"
+            android:textColor="@color/black"/>
+
+        <!-- Price -->
+        <TextView
+            android:id="@+id/tvPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvDuration"
+            android:layout_alignStart="@id/tvDuration"
+            android:text="Price: ₹9999"
+            android:textColor="@color/black"/>
+
+        <!-- Arrow Button -->
+        <ImageButton
+            android:id="@+id/btnNext"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentEnd="true"
+            android:background="@android:color/transparent"
+            android:src="@drawable/arrow_right"
+            android:contentDescription="Go to Details" />
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

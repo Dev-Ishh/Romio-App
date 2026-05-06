@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "214615797761",
+    "firebase_url": "https://romio-2198f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "romio-2198f",
+    "storage_bucket": "romio-2198f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214615797761:android:5aa0bfa8be2f3f4bf81000",
+        "android_client_info": {
+          "package_name": "com.example.romio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIoXkZbBtSdyhsgUxYK2M58ezEscemLqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
